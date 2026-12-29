@@ -57,7 +57,7 @@ export default function Home() {
             </ul>
           </nav>
           <div className="nav-cta">
-            <a href="https://drive.google.com/file/d/1d6VJ4DHtUu3dQ5El8ZfyzyUL8eCbDJQT/view?usp=sharing" className="btn-resume" target="_blank" rel="noopener noreferrer">
+            <a href="https://drive.google.com/file/d/1ZsNER-andAxTecpqHSlxCNQaQNYyDXoz/view?usp=sharing" className="btn-resume" target="_blank" rel="noopener noreferrer">
               Resume
             </a>
             <button
